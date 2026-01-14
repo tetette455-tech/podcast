@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="description" content="L'Observateur — Le podcast d’actualité par et pour les lycéens." />
+  <title>L'Observateur — Podcast lycéen</title>
+
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="assets/logo.png" alt="Logo L'Observateur" class="brand__logo" />
+      <div class="brand__text">
+        <span class="brand__name">L'Observateur</span>
+        <span class="brand__tag">Podcast lycéen</span>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#/" data-link>Accueil</a>
+      <a href="#/episodes" data-link>Épisodes</a>
+      <a href="#/apropos" data-link>À propos</a>
+      <a href="#/contact" data-link>Contact</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="container" id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__title">L'Observateur</div>
+        <div class="footer__small">© <span id="year"></span> — Podcast lycéen 🇫🇷</div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#/mentions">Mentions légales</a>
+        <a href="#/confidentialite">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

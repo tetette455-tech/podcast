@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ep-001",
+    "title": "Épisode 1 — Le CA et le CVL",
+    "date": "2026-01-14",
+    "duration": "12:34",
+    "description": "Retour sur une réunion du conseil d’administration du lycée autour de l’égalité fille-garçon et de la vie lycéenne.",
+    "audioUrl": "assets/audio/episode-1.mp3",
+    "coverUrl": "assets/logo.png",
+    "tags": ["actualité", "lycée", "égalité"]
+  },
+  {
+    "id": "ep-002",
+    "title": "Épisode 2 — Réseaux sociaux : info ou intox ?",
+    "date": "2026-01-21",
+    "duration": "18:02",
+    "description": "Comment trier le vrai du fake ? Méthodes simples et exemples concrets.",
+    "audioUrl": "assets/audio/episode-2.mp3",
+    "coverUrl": "assets/logo.png",
+    "tags": ["réseaux", "fake news", "médias"]
+  }
+]
